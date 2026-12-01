@@ -5,10 +5,10 @@
       "name": "Sunplus Technology Company Limited",
       "currency": "TWD",
       "exchange": "TAI",
-      "price": 21.25,
-      "prevClose": 20.4,
-      "change": 0.85,
-      "changePct": 4.17,
+      "price": 21.9,
+      "prevClose": 21.25,
+      "change": 0.65,
+      "changePct": 3.06,
       "indicators": {
         "K": 52.6,
         "D": 42.53,
@@ -226,10 +226,10 @@
       "name": "Innolux Corporation",
       "currency": "TWD",
       "exchange": "TAI",
-      "price": 35.45,
-      "prevClose": 32.55,
-      "change": 2.9,
-      "changePct": 8.91,
+      "price": 36,
+      "prevClose": 35.45,
+      "change": 0.55,
+      "changePct": 1.55,
       "indicators": {
         "K": 46.95,
         "D": 31.1,
@@ -447,35 +447,34 @@
       "name": "Tesla, Inc.",
       "currency": "USD",
       "exchange": "NMS",
-      "price": 413.73,
-      "prevClose": 400,
-      "change": 13.73,
-      "changePct": 3.43,
+      "price": 424.86,
+      "prevClose": 413.73,
+      "change": 11.13,
+      "changePct": 2.69,
       "indicators": {
-        "K": 78.4,
-        "D": 65.23,
-        "kdSignal": "hold",
-        "dif": 3.85,
-        "macd": 1.41,
-        "osc": 2.44,
+        "K": 85.27,
+        "D": 71.91,
+        "kdSignal": "overbought",
+        "dif": 6.57,
+        "macd": 2.44,
+        "osc": 4.13,
         "macdSignal": "bullish",
-        "rsi6": 68.35,
-        "rsi12": 57.91,
-        "rsi24": 53.95,
-        "ma5": 392.8,
-        "ma20": 382.68,
-        "ma60": 376.08,
-        "ma120": 370.38,
+        "rsi6": 94.07,
+        "rsi12": 59.18,
+        "rsi24": 53.17,
+        "ma5": 400.68,
+        "ma20": 383.73,
+        "ma60": 377.26,
+        "ma120": 370.74,
         "maArrangement": "bull",
-        "bbUpper": 417.09,
-        "bbMid": 382.68,
-        "bbLower": 348.27,
-        "bbSignal": "upper_half",
-        "volRatio": 1.24,
-        "score": 76,
+        "bbUpper": 421.75,
+        "bbMid": 383.73,
+        "bbLower": 345.71,
+        "bbSignal": "above_upper",
+        "volRatio": 0.49,
+        "score": 60,
         "history": {
           "closes": [
-            354.08,
             368.16,
             367.81,
             363.56,
@@ -534,10 +533,10 @@
             384.68,
             380.14,
             400,
-            413.73
+            413.73,
+            424.86
           ],
           "volumes": [
-            65018200,
             51078800,
             32564300,
             29667200,
@@ -596,10 +595,10 @@
             28792900,
             34915800,
             26634600,
-            45642813
+            46424800,
+            17995694
           ],
           "dates": [
-            "2026-09-04",
             "2026-09-08",
             "2026-09-09",
             "2026-09-10",
@@ -658,7 +657,8 @@
             "2026-11-24",
             "2026-11-25",
             "2026-11-27",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-01"
           ]
         }
       }
@@ -667,32 +667,32 @@
   "market": {
     "^TWII": {
       "name": "台股 TAIEX",
-      "price": 41119.55,
-      "prevClose": 39308.08,
-      "change": 1811.47,
-      "changePct": 4.61
+      "price": 41540.04,
+      "prevClose": 41119.55,
+      "change": 420.49,
+      "changePct": 1.02
     },
     "^GSPC": {
       "name": "S&P 500",
-      "price": 7344.73,
-      "prevClose": 7297.49,
-      "change": 47.24,
-      "changePct": 0.65
+      "price": 7403.4,
+      "prevClose": 7344.73,
+      "change": 58.67,
+      "changePct": 0.8
     },
     "^IXIC": {
       "name": "NASDAQ",
-      "price": 24479.21,
-      "prevClose": 24129.5,
-      "change": 349.71,
-      "changePct": 1.45
+      "price": 24751.61,
+      "prevClose": 24479.21,
+      "change": 272.4,
+      "changePct": 1.11
     },
     "^VIX": {
       "name": "VIX",
-      "price": 21.96,
-      "prevClose": 23.81,
-      "change": -1.85,
-      "changePct": -7.77
+      "price": 19.99,
+      "prevClose": 21.96,
+      "change": -1.97,
+      "changePct": -8.97
     }
   },
-  "updatedAt": "2026-11-30T22:47:20.725Z"
+  "updatedAt": "2026-12-01T16:57:28.534Z"
 }
