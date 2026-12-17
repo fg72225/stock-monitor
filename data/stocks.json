@@ -5,36 +5,34 @@
       "name": "Sunplus Technology Company Limited",
       "currency": "TWD",
       "exchange": "TAI",
-      "price": 19.1,
-      "prevClose": 18.4,
-      "change": 0.7,
-      "changePct": 3.8,
+      "price": 19.45,
+      "prevClose": 19.1,
+      "change": 0.35,
+      "changePct": 1.83,
       "indicators": {
-        "K": 10.54,
-        "D": 23.26,
-        "kdSignal": "oversold",
-        "dif": -0.86,
-        "macd": -0.72,
-        "osc": -0.14,
+        "K": 32.22,
+        "D": 25.36,
+        "kdSignal": "buy",
+        "dif": -0.84,
+        "macd": -0.77,
+        "osc": -0.07,
         "macdSignal": "bearish",
-        "rsi6": 22.39,
-        "rsi12": 35.92,
-        "rsi24": 41.32,
-        "ma5": 19.42,
-        "ma20": 20.41,
-        "ma60": 23.09,
-        "ma120": 25.4,
+        "rsi6": 37.31,
+        "rsi12": 31.58,
+        "rsi24": 38.53,
+        "ma5": 18.97,
+        "ma20": 20.22,
+        "ma60": 22.89,
+        "ma120": 25.14,
         "maArrangement": "bear",
-        "bbUpper": 22.5,
-        "bbMid": 20.41,
-        "bbLower": 18.32,
+        "bbUpper": 22.31,
+        "bbMid": 20.22,
+        "bbLower": 18.13,
         "bbSignal": "lower_half",
-        "volRatio": 1.13,
-        "score": 27,
+        "volRatio": 0.7,
+        "score": 37,
         "history": {
           "closes": [
-            24.75,
-            25.45,
             26.25,
             25.75,
             25.7,
@@ -92,11 +90,11 @@
             20.5,
             19.05,
             18.85,
-            18.4
+            18.4,
+            19.1,
+            19.45
           ],
           "volumes": [
-            1369170,
-            2902778,
             4826973,
             3034341,
             1850699,
@@ -154,11 +152,11 @@
             1145251,
             1975243,
             1502002,
-            1457171
+            1457171,
+            2982235,
+            1268787
           ],
           "dates": [
-            "2026-09-17",
-            "2026-09-18",
             "2026-09-21",
             "2026-09-22",
             "2026-09-23",
@@ -216,7 +214,9 @@
             "2026-12-10",
             "2026-12-11",
             "2026-12-14",
-            "2026-12-15"
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17"
           ]
         }
       }
@@ -226,36 +226,34 @@
       "name": "Innolux Corporation",
       "currency": "TWD",
       "exchange": "TAI",
-      "price": 31.6,
-      "prevClose": 29.05,
-      "change": 2.55,
-      "changePct": 8.78,
+      "price": 32.05,
+      "prevClose": 31.6,
+      "change": 0.45,
+      "changePct": 1.42,
       "indicators": {
-        "K": 12.13,
-        "D": 24.61,
-        "kdSignal": "oversold",
-        "dif": -2.37,
-        "macd": -2.28,
-        "osc": -0.09,
-        "macdSignal": "death_cross",
-        "rsi6": 25.48,
-        "rsi12": 39.83,
-        "rsi24": 35.93,
-        "ma5": 31.26,
-        "ma20": 33.09,
-        "ma60": 41.89,
-        "ma120": 47.33,
+        "K": 33.11,
+        "D": 26.47,
+        "kdSignal": "buy",
+        "dif": -2.13,
+        "macd": -2.25,
+        "osc": 0.12,
+        "macdSignal": "bullish",
+        "rsi6": 45.03,
+        "rsi12": 38.21,
+        "rsi24": 40.41,
+        "ma5": 30.66,
+        "ma20": 32.8,
+        "ma60": 41.34,
+        "ma120": 46.7,
         "maArrangement": "bear",
-        "bbUpper": 37.86,
-        "bbMid": 33.09,
-        "bbLower": 28.33,
+        "bbUpper": 37.35,
+        "bbMid": 32.8,
+        "bbLower": 28.26,
         "bbSignal": "lower_half",
-        "volRatio": 0.95,
-        "score": 20,
+        "volRatio": 1.15,
+        "score": 53,
         "history": {
           "closes": [
-            48.5,
-            48.25,
             50.4,
             50.5,
             49.6,
@@ -313,11 +311,11 @@
             33.75,
             30.95,
             29.65,
-            29.05
+            29.05,
+            31.6,
+            32.05
           ],
           "volumes": [
-            137619378,
-            126376536,
             286391590,
             500636275,
             218023579,
@@ -375,11 +373,11 @@
             60343163,
             70566493,
             81654466,
-            69388478
+            69388478,
+            132622978,
+            95543622
           ],
           "dates": [
-            "2026-09-17",
-            "2026-09-18",
             "2026-09-21",
             "2026-09-22",
             "2026-09-23",
@@ -437,7 +435,9 @@
             "2026-12-10",
             "2026-12-11",
             "2026-12-14",
-            "2026-12-15"
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17"
           ]
         }
       }
@@ -447,32 +447,32 @@
       "name": "Tesla, Inc.",
       "currency": "USD",
       "exchange": "NMS",
-      "price": 367.02,
+      "price": 363.56,
       "prevClose": 366.18,
-      "change": 0.84,
-      "changePct": 0.23,
+      "change": -2.62,
+      "changePct": -0.72,
       "indicators": {
-        "K": 23.54,
-        "D": 25.38,
+        "K": 22.12,
+        "D": 24.9,
         "kdSignal": "hold",
-        "dif": -6.29,
-        "macd": -2.5,
-        "osc": -3.79,
+        "dif": -6.56,
+        "macd": -2.55,
+        "osc": -4.01,
         "macdSignal": "bearish",
-        "rsi6": 53.22,
-        "rsi12": 28.19,
-        "rsi24": 45.27,
-        "ma5": 358.56,
-        "ma20": 381.35,
-        "ma60": 379.11,
-        "ma120": 369.06,
+        "rsi6": 48.49,
+        "rsi12": 26.95,
+        "rsi24": 44.62,
+        "ma5": 357.87,
+        "ma20": 381.18,
+        "ma60": 379.05,
+        "ma120": 369.03,
         "maArrangement": "neutral",
-        "bbUpper": 433.61,
-        "bbMid": 381.35,
-        "bbLower": 329.09,
+        "bbUpper": 433.65,
+        "bbMid": 381.18,
+        "bbLower": 328.71,
         "bbSignal": "lower_half",
-        "volRatio": 0.48,
-        "score": 40,
+        "volRatio": 0.76,
+        "score": 42,
         "history": {
           "closes": [
             380.12,
@@ -534,7 +534,7 @@
             349.17,
             362.57,
             366.18,
-            367.02
+            363.56
           ],
           "volumes": [
             33522500,
@@ -596,7 +596,7 @@
             31249500,
             44125600,
             31219600,
-            17009330
+            27234200
           ],
           "dates": [
             "2026-09-23",
@@ -667,32 +667,32 @@
   "market": {
     "^TWII": {
       "name": "台股 TAIEX",
-      "price": 36866.52,
-      "prevClose": 36102.06,
-      "change": 764.46,
-      "changePct": 2.12
+      "price": 38267.23,
+      "prevClose": 36866.52,
+      "change": 1400.71,
+      "changePct": 3.8
     },
     "^GSPC": {
       "name": "S&P 500",
-      "price": 6979.8,
+      "price": 6974.08,
       "prevClose": 6893.46,
-      "change": 86.34,
-      "changePct": 1.25
+      "change": 80.62,
+      "changePct": 1.17
     },
     "^IXIC": {
       "name": "NASDAQ",
-      "price": 23473.35,
+      "price": 23448.5,
       "prevClose": 23106.43,
-      "change": 366.92,
-      "changePct": 1.59
+      "change": 342.07,
+      "changePct": 1.48
     },
     "^VIX": {
       "name": "VIX",
-      "price": 23.51,
+      "price": 23.77,
       "prevClose": 25.4,
-      "change": -1.89,
-      "changePct": -7.44
+      "change": -1.63,
+      "changePct": -6.42
     }
   },
-  "updatedAt": "2026-12-16T19:32:30.192Z"
+  "updatedAt": "2026-12-17T06:50:25.557Z"
 }
