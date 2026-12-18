@@ -447,35 +447,34 @@
       "name": "Tesla, Inc.",
       "currency": "USD",
       "exchange": "NMS",
-      "price": 376.03,
-      "prevClose": 363.56,
-      "change": 12.47,
-      "changePct": 3.43,
+      "price": 388.77,
+      "prevClose": 376.03,
+      "change": 12.74,
+      "changePct": 3.39,
       "indicators": {
-        "K": 43.55,
-        "D": 31.12,
-        "kdSignal": "buy",
-        "dif": -5.67,
-        "macd": -3.18,
-        "osc": -2.5,
+        "K": 59.91,
+        "D": 40.71,
+        "kdSignal": "hold",
+        "dif": -3.89,
+        "macd": -3.32,
+        "osc": -0.57,
         "macdSignal": "bearish",
-        "rsi6": 89.09,
-        "rsi12": 28.1,
-        "rsi24": 45.87,
-        "ma5": 363.5,
-        "ma20": 380.8,
-        "ma60": 378.98,
-        "ma120": 368.74,
+        "rsi6": 94.32,
+        "rsi12": 35.46,
+        "rsi24": 49.73,
+        "ma5": 371.42,
+        "ma20": 381.51,
+        "ma60": 379.16,
+        "ma120": 368.47,
         "maArrangement": "neutral",
-        "bbUpper": 433.3,
-        "bbMid": 380.8,
-        "bbLower": 328.29,
-        "bbSignal": "lower_half",
-        "volRatio": 0.8,
-        "score": 44,
+        "bbUpper": 434.04,
+        "bbMid": 381.51,
+        "bbLower": 328.99,
+        "bbSignal": "upper_half",
+        "volRatio": 0.53,
+        "score": 34,
         "history": {
           "closes": [
-            377.94,
             372.11,
             357.45,
             352.84,
@@ -534,10 +533,10 @@
             362.57,
             366.18,
             363.56,
-            376.03
+            376.03,
+            388.77
           ],
           "volumes": [
-            26165700,
             45999500,
             39452900,
             32492400,
@@ -596,10 +595,10 @@
             44125600,
             31219600,
             27310700,
-            26533700
+            26533700,
+            16895563
           ],
           "dates": [
-            "2026-09-24",
             "2026-09-25",
             "2026-09-28",
             "2026-09-29",
@@ -658,7 +657,8 @@
             "2026-12-14",
             "2026-12-15",
             "2026-12-16",
-            "2026-12-17"
+            "2026-12-17",
+            "2026-12-18"
           ]
         }
       }
@@ -674,25 +674,25 @@
     },
     "^GSPC": {
       "name": "S&P 500",
-      "price": 7196.6,
-      "prevClose": 6974.08,
-      "change": 222.52,
-      "changePct": 3.19
+      "price": 7269.84,
+      "prevClose": 7196.6,
+      "change": 73.24,
+      "changePct": 1.02
     },
     "^IXIC": {
       "name": "NASDAQ",
-      "price": 24420.18,
-      "prevClose": 23448.5,
-      "change": 971.68,
-      "changePct": 4.14
+      "price": 24654.55,
+      "prevClose": 24420.18,
+      "change": 234.37,
+      "changePct": 0.96
     },
     "^VIX": {
       "name": "VIX",
-      "price": 20.38,
-      "prevClose": 23.77,
-      "change": -3.39,
-      "changePct": -14.26
+      "price": 18.91,
+      "prevClose": 20.38,
+      "change": -1.47,
+      "changePct": -7.21
     }
   },
-  "updatedAt": "2026-12-18T06:08:51.696Z"
+  "updatedAt": "2026-12-18T15:52:59.850Z"
 }
